@@ -178,7 +178,7 @@ export function Footer() {
           <a href="tel:3310464240" className="mt-2 inline-block text-sm hover:text-primary">Tel. 33 1046 4240</a>
         </div>
         <div className="flex flex-col gap-4 sm:flex-row sm:items-start">
-          <img src="/escudo-cucei.png" alt="Escudo CUCEI" className="h-[65px] w-auto shrink-0 self-start rounded-[10px] bg-[#FFFFFF] p-2" loading="lazy" />
+          <img src="/escudo-cucei.png" alt="Escudo CUCEI" className="h-16 w-auto bg-white p-1.5 rounded-lg object-contain" />
           <ul className="space-y-1 text-sm">
             <li><strong className="text-background">Alumno:</strong> Plascencia Gutierrez Irving Yosef</li>
             <li><strong className="text-background">Materia:</strong> Desarrollo de Aplicaciones Web en la Nube y Móviles</li>
