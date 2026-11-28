@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Static frontend only: no server functions, API routes or database (course requirement; deploys as static files to Vercel).
+- `/` is prerendered (vite.config.ts) so `vite build` emits static index.html.
+- Hero image stays at `public/images/hero-cafe.jpg` and logo at `public/escudo-cucei.png` so the user can swap files without code changes.
+- Pick-up form validation lives in `src/lib/pickup.ts` with tests in `src/test/pickup.test.ts`.
